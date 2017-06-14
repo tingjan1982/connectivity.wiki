@@ -28,6 +28,18 @@ https://stackoverflow.com/questions/7975556/how-to-start-postgresql-server-on-ma
     psql -h localhost -P 5432 -U postgres
 
 #### Reference
-* Postgres Docker Image - https://hub.docker.com/_/postgres/
+* Postgres Docker Hub - https://hub.docker.com/_/postgres/
 * Dockerize Postgres - https://docs.docker.com/engine/examples/postgresql_service/#using-the-container-volumes
 
+## Manage Couchbase
+
+### Docker
+
+#### Pull Couchbase Image
+    sudo docker pull couchbase/server
+
+#### Run
+    sudo docker run -d --name couchbase -p 8091-8094:8091-8094 -p 11210:11210 couchbase
+
+#### Reference
+* Couchase Docker Hub - https://hub.docker.com/r/couchbase/server/
