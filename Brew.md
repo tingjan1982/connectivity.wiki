@@ -1,13 +1,15 @@
 ## Zsh and OhMySsh
 
-https://ohmyz.sh/#install
-https://github.com/ohmyzsh/ohmyzsh/wiki
+> https://ohmyz.sh/#install
+> https://github.com/ohmyzsh/ohmyzsh/wiki
 
-## Autojump
+## Autojump 
+
+> https://github.com/wting/autojump
 
 Install Autojump via brew and update the .zshrc plugins entry:
 
-> plugins=(git autojump)
+plugins=(git autojump)
 
 ```
 ➜  ~ brew install autojump
