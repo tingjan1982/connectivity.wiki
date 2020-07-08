@@ -1,3 +1,39 @@
+## Zsh and OhMySsh
+
+https://ohmyz.sh/#install
+https://github.com/ohmyzsh/ohmyzsh/wiki
+
+## Autojump
+
+Install Autojump via brew and update the .zshrc plugins entry:
+
+> plugins=(git autojump)
+
+```
+➜  ~ brew install autojump
+Updating Homebrew...
+==> Auto-updated Homebrew!
+Updated 1 tap (homebrew/cask).
+==> Updated Casks
+kui
+
+==> Downloading https://homebrew.bintray.com/bottles/autojump-22.5.3.catalina.bottle.tar.gz
+######################################################################## 100.0%
+==> Pouring autojump-22.5.3.catalina.bottle.tar.gz
+==> Caveats
+Add the following line to your ~/.bash_profile or ~/.zshrc file (and remember
+to source the file to update your current session):
+  [ -f /usr/local/etc/profile.d/autojump.sh ] && . /usr/local/etc/profile.d/autojump.sh
+
+If you use the Fish shell then add the following line to your ~/.config/fish/config.fish:
+  [ -f /usr/local/share/autojump/autojump.fish ]; and source /usr/local/share/autojump/autojump.fish
+
+zsh completions have been installed to:
+  /usr/local/share/zsh/site-functions
+==> Summary
+🍺  /usr/local/Cellar/autojump/22.5.3: 20 files, 169.2KB
+```
+
 ## Ruby installation logs
 
 ```
